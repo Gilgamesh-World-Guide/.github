@@ -3,9 +3,10 @@
 # 🌍 Gilgamesh World Guide | كلكامش دليل العالم
 ### Breaking Language Barriers in Global Trade, Social Networking & AI
 
-[![Website](https://shields.io)](https://worldguid.com)
-[![Languages](https://shields.io)](https://worldguid.com)
-[![AI Assistant](https://shields.io)](https://worldguid.com)
+
+| 🌐 **Official Website** | 🌍 **Translation Engine** | 🤖 **AI Assistant** |
+| :---: | :---: | :---: |
+| [worldguid.com](https://worldguid.com) | **33 Languages (Real-Time)** | **Enkidu AI (إنكيدو)** |
 
 </div>
 
